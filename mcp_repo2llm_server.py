@@ -72,6 +72,11 @@ async def get_local_repo(repo_path: str)->str:
         return "Processing timeout, please check repository size or file count"
     except Exception as e:
         return f"Processing failed: {str(e)}"
+
+def main():
+    """Entry point for the MCP server"""
+    mcp.run(transport='stdio')
+
 if __name__ == "__main__":
     # Initialize and run the server
-    mcp.run(transport='stdio')
+    main()

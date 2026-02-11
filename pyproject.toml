@@ -1,5 +1,5 @@
 [project]
-name = "mcp-repo2llm-server"
+name = "iflow-mcp_crisschan-mcp-repo2llm-server"
 version = "0.1.0"
 description = "get repo2llm from mcp"
 readme = "README.md"
@@ -15,3 +15,6 @@ dependencies = [
     "python-gitlab>=5.6.0",
     "tqdm>=4.67.1",
 ]
+
+[project.scripts]
+mcp-repo2llm-server = "mcp_repo2llm_server:main"
