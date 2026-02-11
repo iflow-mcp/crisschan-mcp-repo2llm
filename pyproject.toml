@@ -1,6 +1,6 @@
 [project]
 name = "iflow-mcp_crisschan-mcp-repo2llm-server"
-version = "0.1.0"
+version = "0.1.1"
 description = "get repo2llm from mcp"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -18,3 +18,9 @@ dependencies = [
 
 [project.scripts]
 mcp-repo2llm-server = "mcp_repo2llm_server:main"
+
+[tool.setuptools]
+packages = ["repo2llm", "mcp_repo2llm_server"]
+
+[tool.setuptools.package-dir]
+"" = "."
